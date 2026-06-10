@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Development paused** – due to limited time and resources, active development of TOTP Sync is currently on hold. The app is stable at v0.5.0-beta and fully usable, but new features and fixes are not planned for now. Development may resume in the future.
+
 ## 📖 About
 ...
 
